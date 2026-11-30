@@ -1,13 +1,13 @@
 {
-    "latestVersion": "3.1.4",
+    "latestVersion": "3.1.5",
     "critical": false,
-    "notes": "<b>v3.1.4 Update</b><br>Adjust the actor's default portrait directly from the Portrait tab. Fixed portrait field alignment and character-name wrapping. Settings retain scroll positions when editing variants or returning to an actor or tab.",
+    "notes": "<b>v3.1.5 Update</b><br>Joining a world on a remote server takes less time. Fixed names and resources on Epic Fantasy cards shifting out of line for characters the viewer does not own.",
     "downloadUrl": "",
     "forceResetId": null,
     "announcement": {
         "show": true,
-        "id": "v3.1.4-release",
-        "title": "⚔️ Stylish Action HUD v3.1.4",
-        "content": "<p>v3.1.4 Update</p><ul><li>Adjust the default portrait's scale and position without adding a variant. Removing the last variant returns to the default image.</li><li>Portrait variant fields stay aligned in narrow settings windows.</li><li>Character names above the Action Menu wrap between words, with more room in Epic Fantasy and Glass.</li><li>Settings retain scroll positions when adding or removing variants and when returning to an actor or tab.</li></ul>"
+        "id": "v3.1.5-release",
+        "title": "⚔️ Stylish Action HUD v3.1.5",
+        "content": "<p>v3.1.5 Update</p><ul><li>Joining a world on a remote server takes less time. The module's scripts now load as 5 files instead of 128.</li><li>Fixed names and resources on Epic Fantasy cards shifting out of line for characters the viewer does not own. Cards now line up the same for owners, other players and the GM.</li></ul>"
     }
 }
