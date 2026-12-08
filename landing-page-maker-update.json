@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.1.7",
+  "latestVersion": "1.1.10",
   "downloadUrl": "",
-  "notes": "<b>v1.1.7 Update</b><br>- Added Last Session, The Company, Quest Ledger, and World Lore screens to Crimson Codex.<br>- Fixed missing or misplaced parts when previewing or editing list row states.<br>- Improved Scene zoom performance and image clarity, with text and shapes sharpening after the camera stops.<br>- Fixed overlapping toolbar buttons in narrower editor windows.<br>Create a new page from the Crimson Codex template to use these screens.",
+  "notes": "<b>v1.1.10 Update</b><br>- Choose Follow system setting, Always play, or Off in your personal animation settings.<br>- A one-time notice explains when your system disables animations and lets you enable them for Landing Page Maker.<br>- Editors and transition previews show when animations are off, with a button to turn them on.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "landing-page-maker-v1.1.7-release",
+    "id": "landing-page-maker-v1.1.10-release",
     "show": true,
-    "title": "🎨 Landing Page Maker v1.1.7",
-    "content": "<p><b>Landing Page Maker v1.1.7</b></p><ul><li>Added Last Session, The Company, Quest Ledger, and World Lore screens to Crimson Codex.</li><li>Fixed missing or misplaced parts when previewing or editing list row states.</li><li>Improved Scene zoom performance and image clarity, with text and shapes sharpening after the camera stops.</li><li>Fixed overlapping toolbar buttons in narrower editor windows.</li></ul><p>Create a new page from the Crimson Codex template to use these screens.</p>"
+    "title": "🎨 Landing Page Maker v1.1.10",
+    "content": "<p><b>Landing Page Maker v1.1.10</b></p><ul><li>Choose Follow system setting, Always play, or Off in your personal animation settings.</li><li>A one-time notice explains when your system disables animations and lets you enable them for Landing Page Maker.</li><li>Editors and transition previews show when animations are off, with a button to turn them on.</li></ul>"
   }
 }
