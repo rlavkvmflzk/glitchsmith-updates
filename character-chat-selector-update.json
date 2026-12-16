@@ -1,13 +1,13 @@
 {
-  "latestVersion": "3.4.9",
+  "latestVersion": "4.0.0",
   "downloadUrl": "",
-  "notes": "<b>v3.4.9 Compatibility Fixes</b><br>🐛 <b>PF2E chat layout:</b> PF2E chat headers now keep the message author line below the character name instead of collapsing into one row.<br>🐛 <b>CoC7E Fight Back dropdown:</b> The Fight Back weapon dropdown now appears near the chat card button instead of jumping to the top of the chat log.",
+  "notes": "<b>v4.0.0 Speaker picker</b><br>Search actors by name and star your favorites. The picker remembers the last tab you chose.<br>Right-click a message to edit its text or HTML. Whispers keep their recipients.<br>Chat keeps your place while images load or D&amp;D5e cards change height.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "character-chat-selector-v3.4.9-pf2e-coc7e-fixes",
+    "id": "character-chat-selector-v4.0.0-release",
     "show": true,
-    "title": "Character Chat Selector v3.4.9",
-    "content": "<p><b>Character Chat Selector v3.4.9 fixes two system compatibility issues.</b></p><ul><li>PF2E chat headers now keep the message author line below the character name.</li><li>CoC7E Fight Back weapon dropdowns now open near the chat card button instead of the top of the chat log.</li></ul>"
+    "title": "Character Chat Selector v4.0.0",
+    "content": "<p>Star an actor in the All tab, then switch to Favorites. The picker will reopen there the next time you choose a speaker.</p><ul><li>Assign or clear shortcuts in the Hotkeys tab.</li><li>Right-click a message to edit its text or HTML.</li><li>Character sheets and other modules keep their own speakers.</li><li>Foundry now manages chat history. CCS keeps your old optimization settings but no longer applies them.</li></ul>"
   }
 }
