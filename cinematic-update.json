@@ -1,12 +1,12 @@
 {
-  "latestVersion": "3.0.4",
+  "latestVersion": "3.0.6",
   "downloadUrl": "",
-  "notes": "<b>v3.0.4 Update</b><br>- Added Keep characters on their side to the Versus Screen tab.<br>- Fixed Fantasy Versus shadows covering other characters.<br>- Fixed default Teko loading and Tarot and Paper Theater theme fonts.<br>- Removed nonfunctional trigger controls from the Scene Editor.<br>- Fixed bundled sounds on The Forge and missing default sounds in older presets.",
+  "notes": "<b>v3.0.6 Update</b><br>- Trigger scene presets from six kinds of changes in Stylish Calendar.<br>- Include the date, weekday, weather or event name in cut-in text.",
   "critical": false,
   "announcement": {
-    "id": "v3.0.4-release",
+    "id": "v3.0.6-release",
     "show": true,
-    "title": "🎬 Cinematic Cut-ins v3.0.4",
-    "content": "<p><b>v3.0.4 Update</b></p><ul><li>Added <b>Keep characters on their side</b> to the Versus setup's Screen tab. Character images are clipped at the boundary between the sides, with the theme's dividing line drawn over them.</li><li>Fixed doorway shadows covering other characters in Fantasy Versus screens with multiple characters on a side.</li><li>Fixed the default Teko font not loading and Tarot and Paper Theater using Teko instead of their own theme font.</li><li>Removed trigger lists and Add Trigger buttons that did not work in the Scene Editor. Combat start, round start, and combat end automation remain available.</li><li>Fixed bundled sound effects failing to play on The Forge. The sound picker finds the host's uploaded module sounds, and older presets with missing default sounds use bundled replacements.</li></ul>"
+    "title": "🎬 Cinematic Cut-ins v3.0.6",
+    "content": "<p>With Stylish Calendar active, open the Triggers tab of a scene preset.</p><ul><li>Play a cut-in at sunrise, sunset, a day or weather change, an event start or a deadline. A preset plays once if several triggers match the same time change.</li><li>Events visible only to the GM or their author do not trigger cut-ins.</li><li>Use {{date}}, {{weekday}}, {{weather}} and {{event}} in cut-in text.</li></ul>"
   }
 }

@@ -1,13 +1,13 @@
 {
-  "latestVersion": "3.0.0",
+  "latestVersion": "3.0.3",
   "downloadUrl": "",
-  "notes": "<b>v3.0.0 Update</b><br>- Use phone apps without a connected GM while the Foundry world stays running, including messages, Social, calls, banking, and prepared Gacha pools. Requires GlitchSmith Library 0.13.2 or later.<br>- Register custom image emoji, share world emoji, preview emoji while typing, and react to messages.<br>- Create group polls, pin messages, and save messages to Notes with a link to the original.<br>- Search full conversation history and browse shared photos.<br>- Transfer money from Contacts and request payments in direct or group chats, including individual amounts, split totals, or one member paying.<br>- Keep direct messages after changing phone numbers. Incoming updates preserve drafts and scrolling.",
+  "notes": "<b>v3.0.3 Update</b><br>- Use Stylish Calendar for the phone clock, events and weather.<br>- Fixed missing event dots, stale months and clipped dates.<br>- Fixed Social post order after a time change and dates on scheduled posts.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "smartphone-widget-v3.0.0-feature-update",
+    "id": "smartphone-widget-v3.0.3-feature-update",
     "show": true,
-    "title": "📱 Smartphone Widget v3.0.0",
-    "content": "<p>Smartphone Widget v3.0.0 lets players keep using their phones without a connected GM while the Foundry world stays running. Requires GlitchSmith Library 0.13.2 or later.</p><ul><li>Messages, Social, contacts, gallery, notes, calendar, and phone customization save and sync without a GM. Calls, banking, prepared Gacha pools, and multiplayer Checkers also work.</li><li>Add custom image emoji, including animated GIFs. GMs can share emoji with every phone. Preview emoji in the message draft and leave reactions on messages.</li><li>Create group polls with single or multiple choices and optional anonymous voting. Open ongoing polls or the pinned-message list from the top of a conversation.</li><li>Save messages to Notes, search a conversation's full history, and browse its shared photos. Return to the original message from each view.</li><li>Send money from Contacts or request payments in a conversation. Group requests support individual amounts, splitting a total, or one member paying.</li><li>Changing a phone number keeps its direct messages and read status. Incoming updates preserve drafts and scrolling.</li></ul><p>Scheduled Social publishing and world time controls still require a GM. File uploads and saved image edits require Foundry's Upload Files permission.</p>"
+    "title": "📱 Smartphone Widget v3.0.3",
+    "content": "<p>Choose Stylish Calendar as the phone's time source to use its clock, custom months and named days.</p><ul><li>The phone lists the Stylish Calendar events you can see. Open Stylish Calendar to edit them. Events created on the phone stay there.</li><li>The Weather app and widgets follow Stylish Calendar when its weather is enabled.</li><li>The Calendar app marks event days again and opens on the current month. The home widget shows complete dates for years of any length.</li><li>Social posts stay in publication order when the clock goes back. Scheduled posts show the game date when the phone uses game time.</li></ul>"
   }
 }

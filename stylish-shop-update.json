@@ -1,13 +1,13 @@
 {
-  "latestVersion": "2.2.0",
+  "latestVersion": "2.3.0",
   "downloadUrl": "",
-  "notes": "<b>v2.2.0 Update</b><br>- Use dice formulas for Stock Pool product counts and stock, with pool defaults and per-item stock formulas.<br>- Roll prices such as 3d6 * 100 and choose a system or GlitchSmith Library currency.<br>- Applying keeps the preview's quantities and prices. Scheduled Stock Pool rotation rerolls them; Restock All refills stock and keeps prices.<br>- Save formulas and currency choices in world Stock Pool presets. Rolls do not appear in chat.",
+  "notes": "<b>v2.3.0 Update</b><br>- Choose which sheet and virtual currencies each shop accepts for payments, sales and exchanges.<br>- Show sales and restocks on Stylish Calendar for GMs or everyone.<br>- Dark Fantasy adds optional riveted iron panels.<br>- Fixed file pickers and editor dialogs opening behind other windows.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "stylish-shop-v2.2.0-release",
+    "id": "stylish-shop-v2.3.0-release",
     "show": true,
-    "title": "🛍️ Stylish Shop v2.2.0",
-    "content": "<p>In Shop Settings under <b>Products &amp; stock</b>, open a category's <b>Stock pool</b> and choose <b>Dice formula</b>.</p><ul><li>Roll product counts and stock with formulas such as <code>2d6</code> or <code>1d6 + 2</code>. Set a default stock formula or override it per item.</li><li>Roll each product's price with a formula such as <code>3d6 * 100</code> and select a system or GlitchSmith Library currency. Individual items can use their own formula or source price. Currency rounding, shop multipliers and discounts apply; random price variance is disabled for rolled prices.</li><li>Applying keeps the preview's quantities and prices. Scheduled Stock Pool rotation rerolls them; <b>Restock All</b> refills the last rolled stock and keeps the rolled prices.</li><li>World Stock Pool presets save formulas, selected currencies and per-item settings. These rolls do not appear in chat.</li></ul>"
+    "title": "🛍️ Stylish Shop v2.3.0",
+    "content": "<p>Turn on Use only selected currencies in Shop Settings to choose which balances appear in this shop and its smartphone catalog.</p><ul><li>Purchases, sales, change and currency exchanges use only the selected currencies. Set Shop Price Currency to convert prices from other currencies.</li><li>For sales or restocks, change Show on Stylish Calendar from Don't show to GM only or Everyone. Sales need a game-time end date. Both entries disappear while the phone uses its own clock.</li><li>Dark Fantasy uses riveted iron panels by default. To turn them off, open Shop Settings and find Dark Fantasy Details on the Appearance tab.</li><li>Fixed file pickers and the subfolder, image and link dialogs opening behind other windows.</li></ul>"
   }
 }

@@ -1,13 +1,13 @@
 {
-  "latestVersion": "0.13.2",
+  "latestVersion": "0.14.0",
   "downloadUrl": "",
-  "notes": "<b>v0.13.2 Update</b><br>- A GM change during a character sheet payment could leave the character's next payment blocked. The wallet now records confirmed payments and declines when another GM takes over.",
+  "notes": "<b>v0.14.0 Update</b><br>- Added support for Stylish Calendar with or without Smartphone Widget.<br>- Connected modules now read dates, weekdays and the names of extra days correctly.<br>- Game-time schedules now update when the GM switches the phone to Stylish Calendar.<br>- Fixed incorrect years in dates from Foundry's calendar.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "glitchsmith-lib-v0.13.2-release",
+    "id": "glitchsmith-lib-v0.14.0-release",
     "show": true,
-    "title": "📚 GlitchSmith Library v0.13.2",
-    "content": "<p>If a GM takes over while a character sheet payment is being processed, the wallet now records whether the payment went through or was declined. The character can make their next purchase, and retrying a completed payment uses the original receipt.</p>"
+    "title": "📚 GlitchSmith Library v0.14.0",
+    "content": "<p>GlitchSmith Library now supports Stylish Calendar with or without Smartphone Widget.</p><ul><li>Connected modules now read dates, weekdays and the names of extra days correctly.</li><li>Game-time schedules now update when the GM switches Smartphone Widget's time source to Stylish Calendar.</li><li>Fixed incorrect years in dates from Foundry's calendar. Saved sale and restock times stay the same.</li></ul>"
   }
 }

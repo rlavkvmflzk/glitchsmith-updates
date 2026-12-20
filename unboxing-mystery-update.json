@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.6.1",
+  "latestVersion": "1.6.2",
   "downloadUrl": "",
-  "notes": "<b>v1.6.1 Update</b><br>Fixed gacha spectators getting stuck on the first reward when players receive all results at once.<br>Each spectator window follows the correct draw, including when players advance quickly.<br>Watching GMs can use View All to inspect every reward in their own window.",
+  "notes": "<b>v1.6.2 Update</b><br>- Choose named calendar days for gacha banner dates.<br>- Fixed leap-year dates and daily refills when the length of a day changes.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "unboxing-mystery-v1.6.1-release",
+    "id": "unboxing-mystery-v1.6.2-release",
     "show": true,
-    "title": "🎁 Unboxing the Mystery v1.6.1",
-    "content": "<p>Unboxing the Mystery v1.6.1 fixes gacha spectator results.</p><ul><li>Spectators see all rewards when players receive all results at once.</li><li>Each spectator window follows the correct draw, including when players advance quickly.</li><li>Watching GMs can use View All to inspect every reward in their own window.</li></ul>"
+    "title": "🎁 Unboxing the Mystery v1.6.2",
+    "content": "<p>Gacha banners that use game time can start or end on named days in Stylish Calendar.</p><ul><li>The date picker accounts for leap years and skips months with no days in the selected year.</li><li>Changing the length of a game day could shift daily stock refills or trigger an extra refill.</li></ul>"
   }
 }

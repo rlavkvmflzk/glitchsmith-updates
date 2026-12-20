@@ -1,0 +1,13 @@
+{
+  "latestVersion": "1.0.0",
+  "downloadUrl": "",
+  "notes": "<b>v1.0.0 Early Access</b><br>Requires GlitchSmith Library v0.14.0 or later.<br>- Choose from six themes and switch between month and year views.<br>- Set recurring events, reminders and deadlines.<br>- Link scenes to local weather and daylight, even on custom calendars.",
+  "critical": false,
+  "forceResetId": null,
+  "announcement": {
+    "id": "stylish-calendar-v1.0.0-release",
+    "show": true,
+    "title": "📅 Stylish Calendar v1.0.0",
+    "content": "<p>Stylish Calendar is available in Early Access for Foundry VTT v13 and v14. It requires GlitchSmith Library v0.14.0 or later.</p><ul><li>Pick one of six themes for the HUD, calendar and day transitions. Press Y in the calendar to see the whole year.</li><li>Set recurring events, choose who can see them and add personal reminders. The GM can stop at the first important event or deadline when skipping ahead.</li><li>Link scenes to local daylight and weather. Use the system calendar, build your own or import a compatible calendar.</li></ul>"
+  }
+}

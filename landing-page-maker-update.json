@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.1.10",
+  "latestVersion": "1.1.11",
   "downloadUrl": "",
-  "notes": "<b>v1.1.10 Update</b><br>- Choose Follow system setting, Always play, or Off in your personal animation settings.<br>- A one-time notice explains when your system disables animations and lets you enable them for Landing Page Maker.<br>- Editors and transition previews show when animations are off, with a button to turn them on.",
+  "notes": "<b>v1.1.11 Update</b><br>- Show the date, local weather or nearest deadline from Stylish Calendar in a text element.<br>- Choose a preset format or combine the six available fields.<br>- Fixed the year in live text that reads Foundry's calendar directly.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "landing-page-maker-v1.1.10-release",
+    "id": "landing-page-maker-v1.1.11-release",
     "show": true,
-    "title": "🎨 Landing Page Maker v1.1.10",
-    "content": "<p><b>Landing Page Maker v1.1.10</b></p><ul><li>Choose Follow system setting, Always play, or Off in your personal animation settings.</li><li>A one-time notice explains when your system disables animations and lets you enable them for Landing Page Maker.</li><li>Editors and transition previews show when animations are off, with a button to turn them on.</li></ul>"
+    "title": "🎨 Landing Page Maker v1.1.11",
+    "content": "<p>Text elements can display live values from Stylish Calendar.</p><ul><li>Open Connect a live value and select Stylish Calendar to show the date, local weather or nearest deadline.</li><li>Pick a format or combine {date}, {weekday}, {weather}, {temperature}, {deadline} and {countdown}.</li><li>Live text that reads the date directly from Foundry's calendar could show the wrong year. It now uses the calendar's starting year.</li></ul>"
   }
 }
