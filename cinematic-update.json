@@ -1,12 +1,12 @@
 {
-  "latestVersion": "3.0.6",
+  "latestVersion": "3.0.7",
   "downloadUrl": "",
-  "notes": "<b>v3.0.6 Update</b><br>- Trigger scene presets from six kinds of changes in Stylish Calendar.<br>- Include the date, weekday, weather or event name in cut-in text.",
+  "notes": "<b>v3.0.7 Update</b><br>- Cinematic effects and screen animations now play even when Reduce Motion is on in your system settings.",
   "critical": false,
   "announcement": {
-    "id": "v3.0.6-release",
+    "id": "v3.0.7-release",
     "show": true,
-    "title": "🎬 Cinematic Cut-ins v3.0.6",
-    "content": "<p>With Stylish Calendar active, open the Triggers tab of a scene preset.</p><ul><li>Play a cut-in at sunrise, sunset, a day or weather change, an event start or a deadline. A preset plays once if several triggers match the same time change.</li><li>Events visible only to the GM or their author do not trigger cut-ins.</li><li>Use {{date}}, {{weekday}}, {{weather}} and {{event}} in cut-in text.</li></ul>"
+    "title": "🎬 Cinematic Cut-ins v3.0.7",
+    "content": "<p>Personal cut-ins and All-Out Attacks now show cinematic effects even when Reduce Motion is on in your system settings.</p><ul><li>Old TV, Lightning, and Monochrome Film keep their animations.</li><li>To turn off particle and impact effects on your screen, select <b>Disable Cinematic Effects for Me</b> in the module settings.</li></ul>"
   }
 }
