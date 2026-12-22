@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.0.3",
   "downloadUrl": "",
-  "notes": "<b>v1.0.0 Early Access</b><br>Requires GlitchSmith Library v0.14.0 or later.<br>- Choose from six themes and switch between month and year views.<br>- Set recurring events, reminders and deadlines.<br>- Link scenes to local weather and daylight, even on custom calendars.",
+  "notes": "<b>v1.0.3 Update</b><br>- GMs can hide routine events by category from the month grid and Year View.<br>- Year View now lists edited occurrences on their own dates.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "stylish-calendar-v1.0.0-release",
+    "id": "stylish-calendar-v1.0.3-release",
     "show": true,
-    "title": "📅 Stylish Calendar v1.0.0",
-    "content": "<p>Stylish Calendar is available in Early Access for Foundry VTT v13 and v14. It requires GlitchSmith Library v0.14.0 or later.</p><ul><li>Pick one of six themes for the HUD, calendar and day transitions. Press Y in the calendar to see the whole year.</li><li>Set recurring events, choose who can see them and add personal reminders. The GM can stop at the first important event or deadline when skipping ahead.</li><li>Link scenes to local daylight and weather. Use the system calendar, build your own or import a compatible calendar.</li></ul>"
+    "title": "📅 Stylish Calendar v1.0.3",
+    "content": "<p>In <b>Manage Categories</b>, GMs can turn on <b>Hide from calendar days</b>. The selected day's schedule and <b>Event List</b> still show hidden events. Deadlines, important events and holidays stay visible.</p><p>Year View now shows individually edited occurrences on their own dates and groups the rest of the series in one row.</p>"
   }
 }
