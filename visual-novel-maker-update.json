@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.5.2",
-  "notes": "<b>v1.5.2 Update</b><br>Live Mode dialogue no longer takes its text color and font from another module's chat message styling. Also includes the Clear Speaker button from v1.5.1.",
+  "latestVersion": "1.7.1",
+  "notes": "<b>v1.7.1 Update</b><br>You can now enter a location name in Story sequences and node settings, including on existing Location actions.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "visual-novel-maker-v1.5.2-release",
+    "id": "visual-novel-maker-v1.7.1-release",
     "show": true,
-    "title": "🌸 Visual Novel Maker v1.5.2",
-    "content": "<p>v1.5.2 fixes Live Mode dialogue taking its text color and font from other chat modules. It also includes the Clear Speaker button from v1.5.1.</p><ul><li>Text color and font that another module applies to a whole chat message no longer carry into Live Mode dialogue or the Dialogue Backlog. Colors and fonts applied to selected text in the chat input still carry over.</li><li>From v1.5.1: the Clear Speaker icon button on the character bar returns chat to its default speaker and stops your microphone from triggering character speaking animations until you select a character again. Characters stay on stage. If Character Chat Selector is active, its selection also returns to Default.</li></ul>"
+    "title": "🌸 Visual Novel Maker v1.7.1",
+    "content": "<p>Open a Location action in a Story and type the name in the new Location Name field.</p><ul><li>The sequence preview shows the header as you type. Select Clear Location to hide it in the preview.</li><li>Node settings show each action by name, along with the location you entered.</li><li>Setting a new location right after clearing the previous one now keeps the new name visible.</li></ul>"
   }
 }
