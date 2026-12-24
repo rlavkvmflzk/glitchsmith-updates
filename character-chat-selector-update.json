@@ -1,13 +1,13 @@
 {
-  "latestVersion": "4.0.0",
+  "latestVersion": "4.1.0",
   "downloadUrl": "",
-  "notes": "<b>v4.0.0 Speaker picker</b><br>Search actors by name and star your favorites. The picker remembers the last tab you chose.<br>Right-click a message to edit its text or HTML. Whispers keep their recipients.<br>Chat keeps your place while images load or D&amp;D5e cards change height.",
+  "notes": "<b>v4.1.0 Chat scrolling</b><br>Chat keeps your place while you read older messages, even when Midi-QOL updates a card or Dice So Nice reveals a roll.<br>Scroll back to the bottom to follow new messages again.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "character-chat-selector-v4.0.0-release",
+    "id": "character-chat-selector-v4.1.0-release",
     "show": true,
-    "title": "Character Chat Selector v4.0.0",
-    "content": "<p>Star an actor in the All tab, then switch to Favorites. The picker will reopen there the next time you choose a speaker.</p><ul><li>Assign or clear shortcuts in the Hotkeys tab.</li><li>Right-click a message to edit its text or HTML.</li><li>Character sheets and other modules keep their own speakers.</li><li>Foundry now manages chat history. CCS keeps your old optimization settings but no longer applies them.</li></ul>"
+    "title": "Character Chat Selector v4.1.0",
+    "content": "<p>When you scroll up to read an earlier roll, new messages and card updates no longer pull you back to the bottom.</p><ul><li>The jump-to-bottom button appears after a short scroll up, even in long chat logs.</li><li>Chat resumes following new messages when you reach the bottom, even if a message arrives as you scroll down.</li></ul>"
   }
 }
