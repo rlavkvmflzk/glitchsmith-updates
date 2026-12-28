@@ -1,12 +1,12 @@
 {
-  "latestVersion": "3.0.7",
+  "latestVersion": "3.0.8",
   "downloadUrl": "",
-  "notes": "<b>v3.0.7 Update</b><br>- Cinematic effects and screen animations now play even when Reduce Motion is on in your system settings.",
+  "notes": "<b>v3.0.8 Update</b><br>- You can reopen Active Config without resetting triggers after using Replace Triggers.<br>- Global presets now carry trigger rules over to other characters.<br>- Fixed an extra On Use cut-in with Midi-QOL 14.7.<br>- Foundry 14.371 now shows which trigger macro needs GM approval.",
   "critical": false,
   "announcement": {
-    "id": "v3.0.7-release",
+    "id": "v3.0.8-release",
     "show": true,
-    "title": "🎬 Cinematic Cut-ins v3.0.7",
-    "content": "<p>Personal cut-ins and All-Out Attacks now show cinematic effects even when Reduce Motion is on in your system settings.</p><ul><li>Old TV, Lightning, and Monochrome Film keep their animations.</li><li>To turn off particle and impact effects on your screen, select <b>Disable Cinematic Effects for Me</b> in the module settings.</li></ul>"
+    "title": "🎬 Cinematic Cut-ins v3.0.8",
+    "content": "<p>If <b>Active Config</b> stopped opening after you chose <b>Replace Triggers</b>, you can now reopen it without resetting the character's triggers.</p><ul><li>Global presets now keep the trigger rules for a character's cut-in or sequence when you load them on another character.</li><li>With Midi-QOL 14.7 and <b>Roll a separate attack per target</b> enabled, <b>On Use (Item Card)</b> plays once per target again. Attacks with an area template play it once.</li><li>In Foundry 14.371, a notice names the trigger macro that needs GM approval.</li></ul>"
   }
 }
