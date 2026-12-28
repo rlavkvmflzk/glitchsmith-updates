@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.0.3",
+  "latestVersion": "1.1.0",
   "downloadUrl": "",
-  "notes": "<b>v1.0.3 Update</b><br>- GMs can hide routine events by category from the month grid and Year View.<br>- Year View now lists edited occurrences on their own dates.",
+  "notes": "<b>v1.1.0 Update</b><br>- Click the time on the HUD and drag the marker on the new clock to change the time.<br>- Scenes that follow the time of day take on sunset and night colors.<br>- Add eclipses and weather sounds, and use your own theme images.<br>- Fixed secret text in imported notes ending up in events that players can see.",
   "critical": false,
   "forceResetId": null,
   "announcement": {
-    "id": "stylish-calendar-v1.0.3-release",
+    "id": "stylish-calendar-v1.1.0-release",
     "show": true,
-    "title": "📅 Stylish Calendar v1.0.3",
-    "content": "<p>In <b>Manage Categories</b>, GMs can turn on <b>Hide from calendar days</b>. The selected day's schedule and <b>Event List</b> still show hidden events. Deadlines, important events and holidays stay visible.</p><p>Year View now shows individually edited occurrences on their own dates and groups the rest of the series in one row.</p>"
+    "title": "📅 Stylish Calendar v1.1.0",
+    "content": "<p>Click the time on the HUD to open the new clock, drag its marker and click <b>ADVANCE TIME</b>. <b>Set Date and Time</b> is now the calendar button on that clock.</p><ul><li>Scenes that follow the time of day turn warm at sunset and blue at night. To include every scene, turn on <b>Apply to all scenes</b> in the Scenes tab of the settings.</li><li>Add solar and lunar eclipses, or repeat an event on every full moon. <b>Play weather sounds in scenes</b> is off by default.</li><li>GMs can hide upcoming events, weather and the exact time from players, and use their own images in Fantasy, Dark Fantasy and SF Hologram.</li><li>Fixed secret text in notes from Simple Calendar Reborn and Calendaria ending up in events that players can see. Check the descriptions of events you imported before this version.</li><li>Fixed backups from v1.0.0 and v1.0.1 failing to restore.</li></ul>"
   }
 }
